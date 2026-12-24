@@ -710,7 +710,7 @@ assets:
   - embedded OpenType name table (IDs 0, 13, 14) read with fontTools
   verification: VERIFIED
 - id: asset:void-sys-icons
-  name: VOID.SYS icon artwork (590 SVG sources, generated PNGs)
+  name: VOID.SYS icon artwork (578 SVG sources, generated PNGs)
   relationship:
   - ASSET_SOURCE
   affects:
@@ -721,6 +721,8 @@ assets:
   evidence:
   - 'README: SVG files are the source of truth'
   - 620/620 PNG blobs mirrored into void.os
+  - 'void.sys efdf67a (2026-12-24): 12 duplicate SVG sources removed (590 -> 578; F149)'
+  - 'void.sys 3316706, c037107, 9acc618 (2026-12-24): 455 function-based glyphs drawn with Claude Code (AIL-021) by tools/draw_glyphs.py, original line art in the icon-spec palette, no external artwork used'
   notes: Authorship claimed by Outer Void; no third-party icon source identified.
 - id: asset:third-party-marks-in-icons
   name: Third-party brand marks depicted by VOID.SYS icons (e.g. ChatGPT, Claude, Gemini, Copilot, Perplexity, BLACKBOX
