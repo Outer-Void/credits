@@ -28,6 +28,7 @@ project:
   lineage: []
   credits:
   - asset:void-sys-icons
+  - asset:lawnicons-components
   - asset:third-party-marks-in-icons
   - insp:nova-lawnchair-icon-packs
   - ai:claude-code

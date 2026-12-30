@@ -391,6 +391,7 @@ asset:font/ubuntu-mono
 asset:font/ubuntumono-nerd
 asset:font/victormono-nerd
 asset:font/work-sans
+asset:lawnicons-components
 asset:libgdx-natives
 asset:operationrestore-media
 asset:org-logos

@@ -78,6 +78,7 @@ project:
   - LIN-005
   credits:
   - asset:void-sys-icons
+  - asset:lawnicons-components
   - ai:claude-code
   unresolved:
   - UNR-002

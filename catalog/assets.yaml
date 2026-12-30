@@ -710,7 +710,7 @@ assets:
   - embedded OpenType name table (IDs 0, 13, 14) read with fontTools
   verification: VERIFIED
 - id: asset:void-sys-icons
-  name: VOID.SYS icon artwork (578 SVG sources, generated PNGs)
+  name: VOID.SYS icon artwork (2,605 generated SVG sources, WebP output)
   relationship:
   - ASSET_SOURCE
   affects:
@@ -723,7 +723,22 @@ assets:
   - 620/620 PNG blobs mirrored into void.os
   - 'void.sys efdf67a (2026-12-24): 12 duplicate SVG sources removed (590 -> 578; F149)'
   - 'void.sys 3316706, c037107, 9acc618 (2026-12-24): 455 function-based glyphs drawn with Claude Code (AIL-021) by tools/draw_glyphs.py, original line art in the icon-spec palette, no external artwork used'
+  - 'void.sys f34781b (2026-12-30): all icons redrawn as cockpit instruments with Claude Code (AIL-021) by tools/cockpit.py and the glyph library, original line art, no external artwork used'
   notes: Authorship claimed by Outer Void; no third-party icon source identified.
+- id: asset:lawnicons-components
+  name: Lawnicons appfilter.xml (launch component names)
+  relationship:
+  - ASSET_SOURCE
+  - REQUIRED_LICENSE_NOTICE
+  affects:
+  - repo:void-sys
+  - repo:void-os
+  license: Apache-2.0
+  verification: VERIFIED
+  evidence:
+  - github.com/LawnchairLauncher/lawnicons commit f410b21065589f6311f7d4ea8a1b07abb4702929
+  - 'void.sys f34781b: component names merged into tools/icon_mappings.json, appfilter.xml and icon_map.json; no Lawnicons artwork used'
+  notes: Notice in THIRD_PARTY_NOTICES.md of void.sys and void.os; text in licenses/Apache-2.0.txt.
 - id: asset:third-party-marks-in-icons
   name: Third-party brand marks depicted by VOID.SYS icons (e.g. ChatGPT, Claude, Gemini, Copilot, Perplexity, BLACKBOX
     AI)
