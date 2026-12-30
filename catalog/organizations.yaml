@@ -184,7 +184,7 @@ organizations:
   evidence:
   - termux-background/docs/ANDROID_TERMUX_BRIDGE.md links termux-app RUN_COMMAND docs
   - 'termux-app LICENSE.md: GPLv3 only'
-  notes: 'In termux-background: interface and documentation reference only, no termux-app code copied (no foreign headers found). Since 2026-12-30 a separate GPL-3.0-only repository, termux-app-background (local, not published), patches termux-app v0.118.3 to draw a background image; it keeps termux-app''s licence and history.'
+  notes: 'In termux-background: interface and documentation reference only, no termux-app code copied (no foreign headers found). Since 2026-12-30 a separate GPL-3.0-only repository, termux-app-background (private), patches termux-app v0.118.3 to draw a background image; it keeps termux-app''s licence and history.'
 - id: org:termux-monet
   name: Termux:Monet project
   relationship:
