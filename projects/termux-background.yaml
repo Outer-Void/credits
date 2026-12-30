@@ -21,10 +21,11 @@ project:
   - THIRD_PARTY_NOTICES.md
   excluded_third_party:
   - Third-party components listed in surviving_obligations keep their own licences
+  - 'termux-app-background (native renderer patch to termux/termux-app, GPL-3.0-only) is a separate repository and is not part of this project; the two exchange files only'
   lineage: []
   credits:
   - org:termux
   - org:termux-monet
   - std:android-run-command
   unresolved: []
-  audited: '2026-10-25'
+  audited: '2026-12-30'

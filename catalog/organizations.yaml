@@ -184,7 +184,7 @@ organizations:
   evidence:
   - termux-background/docs/ANDROID_TERMUX_BRIDGE.md links termux-app RUN_COMMAND docs
   - 'termux-app LICENSE.md: GPLv3 only'
-  notes: Interface/documentation reference only; no termux-app code copied (no foreign headers found).
+  notes: 'In termux-background: interface and documentation reference only, no termux-app code copied (no foreign headers found). Since 2026-12-30 a separate GPL-3.0-only repository, termux-app-background (local, not published), patches termux-app v0.118.3 to draw a background image; it keeps termux-app''s licence and history.'
 - id: org:termux-monet
   name: Termux:Monet project
   relationship:
@@ -197,7 +197,7 @@ organizations:
   - 'GitHub API license: GPL-3.0'
   - README cites TermuxBackgroundManager.java as interface reference
   verification: VERIFIED
-  notes: Target interface only. Copying Monet code would import GPL-3.0 obligations; keep it a boundary.
+  notes: 'Target interface only. Copying Monet code would import GPL-3.0 obligations; keep it a boundary. The separate termux-app-background patch follows its approach (image behind the terminal view) and file and property names, reviewed in the Justadudeinspace/termux-monet fork at 8f192567; the code was written anew.'
 - id: org:ggml
   name: The ggml authors (llama.cpp)
   relationship:
